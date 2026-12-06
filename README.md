@@ -1,6 +1,8 @@
 # CO2-Indicator
 Индикатор CO2 на ESP8266 и SCD40 с веб-интерфейсом и индикацией на WS2812B 
 
+![Внешний вид](Media/f3067440-81a8-4e01-a545-9030d27bb417.jpg)
+
 # Используемые элементы
 
 + ESP8266 Wemos D1 Mini (https://aliexpress.ru/item/32787418018.html)
