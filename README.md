@@ -6,7 +6,7 @@
 # Используемые элементы
 
 + ESP8266 Wemos D1 Mini (https://aliexpress.ru/item/32787418018.html)
-+ Датчик CO2 (https://aliexpress.ru/item/1005004221715765.html)
++ Датчик CO2 Sensirion SCD40 (https://aliexpress.ru/item/1005004221715765.html)
 + Круг WS2812B на 8 светодиодов (https://aliexpress.ru/item/32953186414.html)
 + Разъём USB-C (https://aliexpress.ru/item/1005009077338711.html)
 + Стеклянный шар с гравировкой, любой на свой вкус (https://www.ozon.uz/product/svetilnik-dekorativnyy-steklyannyy-shar-s-podsvetkoy-2-meduzy-ot-usb-shar-6sm-menyaet-tsvet-2749233016)
